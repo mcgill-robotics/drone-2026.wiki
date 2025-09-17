@@ -20,9 +20,14 @@ In the boot iso image section, search and insert the .iso file you just download
 Once that is done, click save. The virtual machine should appear on your left. click on the start button, and wait. You will see what is called the GRUB boot menu. Select the "Try or install Ubuntu".
 
 
+##Windows
+
 Download VirtualBox: Visit the [VirtualBox site](https://www.virtualbox.org/), and click on "Download". You should then be redirected to this page, where you can click "Windows Hosts" to begin the download of the VirtualBox Installer.
 
-image image
+image 
+
+image
+
 Install VirtualBox: Once the download is complete, launch the installer and follow the instructions provided by the wizard.
 
 image
