@@ -6,7 +6,6 @@
 
 <img width="1010" height="283" alt="image" src="https://github.com/user-attachments/assets/543b5cde-520b-4122-88ce-0061529220dc" />
 
-You should then be redirected to this page, where you can click "Windows Hosts" to begin the download of the VirtualBox Installer.
 <img width="683" height="322" alt="image" src="https://github.com/user-attachments/assets/f346f1e1-84c0-4b2f-bcfd-4cc0e7c0928f" />
 
 2. **Install VirtualBox:** Once the download is complete, launch the installer and follow the instructions provided by the wizard.
