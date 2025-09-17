@@ -18,27 +18,31 @@
     
 <img width="581" height="336" alt="image" src="https://github.com/user-attachments/assets/6e2633b3-4991-440a-a433-3b433fafd171" />
 
-  We should then be sent to this menu, and select the following:
+    We should then be sent to this menu, and select the following:
     * **OS:** Linux
     * **OS Distribution:** Ubuntu
     * **OS Version:** Ubuntu 22.04 Jammy Jellyfish
-    
+
 <img width="445" height="319" alt="image" src="https://github.com/user-attachments/assets/3f80af19-bef1-4a8a-8d9e-9e9cc0fa2bf2" />
 
 5.  **Configure VM:**
     -   **Name and ISO:** Add an ISO File in the "ISO Image" input, and give your VM a name.
+
         <img width="501" height="357" alt="image" src="https://github.com/user-attachments/assets/d13ef1c3-dea5-4799-9194-2b9909e38d46" />
 
 
     -   **Credentials:** Change the default credentials, as if you don't Ubuntu will create a default account without **sudo** permissions.
+
         <img width="499" height="356" alt="image" src="https://github.com/user-attachments/assets/49a5b89f-7961-406e-9d3b-ea9a8de982d8" />
 
 
     -   **Hardware Allocation:** Allocate as much memory as possible, as well as some CPU cores for your VM.
+
         <img width="431" height="307" alt="image" src="https://github.com/user-attachments/assets/add488e9-0507-402d-9dde-28ab72c6ddbe" />
 
 
     -   **Storage:** Allocate approximately **35GB** of storage for your VM to use, then click **"Finish"**.
+
         <img width="446" height="317" alt="image" src="https://github.com/user-attachments/assets/6b1d77cf-5c1c-4260-a45d-d3cd647ac25b" />
 
 6.  **Network Settings:** Go to **Settings > Network**, and change the adapter to **“Bridged Adapter”** to allow the VM to communicate with your local network.
