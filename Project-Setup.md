@@ -24,55 +24,55 @@ Once that is done, click save. The virtual machine should appear on your left. c
 
 Download VirtualBox: Visit the [VirtualBox site](https://www.virtualbox.org/), and click on "Download". You should then be redirected to this page, where you can click "Windows Hosts" to begin the download of the VirtualBox Installer.
 
-image 
+<img width="1010" height="283" alt="image" src="https://github.com/user-attachments/assets/c607ca4e-f32f-41b3-9446-7e57bb413ae6" />
 
-image
+<img width="683" height="322" alt="image" src="https://github.com/user-attachments/assets/1540b1e1-80d2-4dbb-9693-da093981e88f" />
 
 Install VirtualBox: Once the download is complete, launch the installer and follow the instructions provided by the wizard.
 
-image
+<img width="417" height="328" alt="image" src="https://github.com/user-attachments/assets/56448ec7-5405-4457-bdb3-b68de177edfd" />
 
 Download Ubuntu ISO: Download the [Ubuntu 22.04](https://releases.ubuntu.com/jammy) from the Ubuntu Site.
 
-image
+<img width="517" height="326" alt="image" src="https://github.com/user-attachments/assets/1f48ef9a-7f68-4936-85d7-1e34f2b3206e" />
 
 Create a New Virtual Machine (VM): Once everything is done installing, open up VirtualBox and click on the "New" button to begin configuring your VM.
 
-image
+<img width="581" height="336" alt="image" src="https://github.com/user-attachments/assets/b3609b10-f641-4a4b-b51d-c5442ccb89c7" />
 
 We should then be sent to this menu, and select the following:
 * **OS:** Linux
 * **OS Distribution:** Ubuntu
 * **OS Version:** Ubuntu 22.04 Jammy Jellyfish
 
-image
+<img width="445" height="319" alt="image" src="https://github.com/user-attachments/assets/1889ea90-b46f-421c-a093-bd1a9d460bf5" />
 
 Configure VM:
 
 Name and ISO: Add an ISO File in the "ISO Image" input, and give your VM a name.
 
-image
+<img width="501" height="357" alt="image" src="https://github.com/user-attachments/assets/249c8c13-35fe-4d80-a260-1528abdfb42f" />
 
 Credentials: Change the default credentials, as if you don't Ubuntu will create a default account without sudo permissions.
 
-image
+<img width="499" height="356" alt="image" src="https://github.com/user-attachments/assets/afaa4fd2-c217-41f2-8f9e-51d0eaec0a32" />
 
 Hardware Allocation: Allocate as much memory as possible, as well as some CPU cores for your VM.
 
-image
+<img width="431" height="307" alt="image" src="https://github.com/user-attachments/assets/5a7616e6-f01a-46d4-b870-f97e561bbb6e" />
 
 Storage: Allocate approximately 35GB of storage for your VM to use, then click "Finish".
 
-image
+<img width="446" height="317" alt="image" src="https://github.com/user-attachments/assets/beb5e824-12f6-4725-8d98-34cd9c00ce44" />
 
 Network Settings: Go to Settings > Network, and change the adapter to “Bridged Adapter” to allow the VM to communicate with your local network.
 
-image
+<img width="594" height="371" alt="image" src="https://github.com/user-attachments/assets/21836476-e00a-4916-ad4a-324921d2fb49" />
 
 Start the VM: Now that everything is set up, you can select and start your VM. If everything's working as intended, then it should look like this!
 
-image
+<img width="558" height="392" alt="image" src="https://github.com/user-attachments/assets/01d082b3-48ff-4a13-a391-1e89eceea209" />
 
 Test Connectivity: Click on the dotted-grid button in the bottom-left to open the "App Drawer". Search for the terminal and run ping google.com to test your connectivity. If you get a response, then it works!
 
-image
+<img width="495" height="319" alt="image" src="https://github.com/user-attachments/assets/457500f4-a140-42cb-ba7b-10837c77d998" />
