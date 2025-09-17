@@ -21,36 +21,53 @@ Once that is done, click save. The virtual machine should appear on your left. c
 
 
 Download VirtualBox: Visit the [VirtualBox site](https://www.virtualbox.org/), and click on "Download". You should then be redirected to this page, where you can click "Windows Hosts" to begin the download of the VirtualBox Installer.
+
 image image
 Install VirtualBox: Once the download is complete, launch the installer and follow the instructions provided by the wizard.
+
 image
+
 Download Ubuntu ISO: Download the [Ubuntu 22.04](https://releases.ubuntu.com/jammy) from the Ubuntu Site.
+
 image
+
 Create a New Virtual Machine (VM): Once everything is done installing, open up VirtualBox and click on the "New" button to begin configuring your VM.
+
 image
+
 We should then be sent to this menu, and select the following:
 * **OS:** Linux
 * **OS Distribution:** Ubuntu
 * **OS Version:** Ubuntu 22.04 Jammy Jellyfish
+
 image
+
 Configure VM:
 
 Name and ISO: Add an ISO File in the "ISO Image" input, and give your VM a name.
 
 image
+
 Credentials: Change the default credentials, as if you don't Ubuntu will create a default account without sudo permissions.
 
 image
+
 Hardware Allocation: Allocate as much memory as possible, as well as some CPU cores for your VM.
 
 image
+
 Storage: Allocate approximately 35GB of storage for your VM to use, then click "Finish".
 
 image
+
 Network Settings: Go to Settings > Network, and change the adapter to “Bridged Adapter” to allow the VM to communicate with your local network.
 
 image
+
 Start the VM: Now that everything is set up, you can select and start your VM. If everything's working as intended, then it should look like this!
+
 image
+
 Test Connectivity: Click on the dotted-grid button in the bottom-left to open the "App Drawer". Search for the terminal and run ping google.com to test your connectivity. If you get a response, then it works!
+
 image
