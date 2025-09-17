@@ -18,7 +18,7 @@
     
 <img width="581" height="336" alt="image" src="https://github.com/user-attachments/assets/6e2633b3-4991-440a-a433-3b433fafd171" />
 
-We should then be sent to this menu, and select the following:
+  We should then be sent to this menu, and select the following:
     * **OS:** Linux
     * **OS Distribution:** Ubuntu
     * **OS Version:** Ubuntu 22.04 Jammy Jellyfish
