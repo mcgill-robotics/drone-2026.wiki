@@ -19,6 +19,9 @@ In the boot iso image section, search and insert the .iso file you just download
 
 Once that is done, click save. The virtual machine should appear on your left. click on the start button, and wait. You will see what is called the GRUB boot menu. Select the "Try or install Ubuntu".
 
+<img width="795" height="630" alt="Screenshot 2025-09-17 at 11 34 15 PM" src="https://github.com/user-attachments/assets/52f748e6-39ee-4492-8907-52c5ab217d0a" />
+
+
 
 ### Windows
 
