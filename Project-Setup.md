@@ -21,7 +21,40 @@ Once that is done, click save. The virtual machine should appear on your left. c
 
 <img width="795" height="630" alt="Screenshot 2025-09-17 at 11 34 15 PM" src="https://github.com/user-attachments/assets/52f748e6-39ee-4492-8907-52c5ab217d0a" />
 
+<img width="829" height="786" alt="Screenshot 2025-09-23 at 11 23 09 PM" src="https://github.com/user-attachments/assets/82b0f7a1-5faf-45b7-bc12-8c261b1307a9" />
 
+You will be prompted through a bunch of settings. Do not update the installer, because we want to stay on 22.04, not 25.04. These are my settings:
+- Ubuntu Server (NOT minimized), no third party drivers
+- for mirror configurations, wait a bit until it fetches the ports, then continue
+- use entire disk and set up this disk as an LVM group (this resizes partitions dynamically without reboot)
+- no need to install openSSH (doable later)
+
+After waiting, click on the option "reboot now".
+<img width="1048" height="784" alt="Screenshot 2025-09-23 at 11 42 20 PM" src="https://github.com/user-attachments/assets/019e4642-b31e-4c97-bbd4-bcc9d9139466" />
+
+
+Then, go back to UTM menu window, and go down to the CD/DVD option. Click on "clear". If we dont do this, rebooting the vm will just run the startup bootloader. Then, go back to the VM window and click on the restart vm button in the top left.
+
+<img width="613" height="110" alt="Screenshot 2025-09-23 at 11 44 15 PM" src="https://github.com/user-attachments/assets/3da1a34c-1e81-4e06-8bc8-52b721ae5e63" />
+
+
+You are now launching a live server image of Ubuntu 22.04!
+
+<img width="777" height="459" alt="Screenshot 2025-09-23 at 11 45 09 PM" src="https://github.com/user-attachments/assets/4eb33414-ec15-4c70-942d-75948dac006e" />
+
+However, working with CLI (Command Line Interface). So instead, we will download the GNOME desktop image. Write these commands in order.
+
+`sudo apt install`
+
+`sudo apt upgrade`
+
+`sudo apt install ubuntu-gnome-desktop`
+
+`sudo reboot`
+
+Wait for a bit. You are now ready to work with your own Linux distro.
+
+<img width="1452" height="794" alt="Screenshot 2025-09-24 at 12 09 52 AM" src="https://github.com/user-attachments/assets/96665181-87f6-43c6-8a6f-19b034eef6fa" />
 
 ### Windows
 
