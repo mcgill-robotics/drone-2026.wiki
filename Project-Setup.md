@@ -1,3 +1,5 @@
+**STILL UNDER CONSTRUCTION (if any issues persist, edit the issue + fix under troubleshooting**
+
 ## Ubuntu Setup:
 ### What is Ubuntu and why do we use it?
 Ubuntu is a Linux distribution, a ready-to-use operating system that is built on top of the Linux kernel. For the project, we will be using Ubuntu 22.04.3 (Codenamed Jammy Jellyfish) as our main OS, for many reasons:
@@ -112,3 +114,7 @@ Start the VM: Now that everything is set up, you can select and start your VM. I
 Test Connectivity: Click on the dotted-grid button in the bottom-left to open the "App Drawer". Search for the terminal and run ping google.com to test your connectivity. If you get a response, then it works!
 
 <img width="495" height="319" alt="image" src="https://github.com/user-attachments/assets/457500f4-a140-42cb-ba7b-10837c77d998" />
+
+
+
+# troubleshooting
