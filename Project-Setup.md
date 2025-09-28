@@ -117,4 +117,10 @@ Test Connectivity: Click on the dotted-grid button in the bottom-left to open th
 
 
 
+# ROS2 installation
+Next would be the ros2 installation. For that, its just easier to go through the installation guide here:
+https://docs.ros.org/en/humble/index.html
+
+We are using ros2 Humble Hawksbill because its the most stable version of ros2, without many dependency issues as newer versions, all while still providing LTS (Long Term Support).
+
 # troubleshooting
