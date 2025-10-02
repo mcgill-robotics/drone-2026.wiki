@@ -17,7 +17,7 @@ once the .iso file is downloaded, open UTM, and click on "Add virtual machine" -
 
 <img width="450" height="510" alt="Screenshot 2025-09-16 at 2 51 32 PM" src="https://github.com/user-attachments/assets/b711ef46-fb0b-4515-9e0e-05ac4d5ab043" />
 
-In the boot iso image section, search and insert the .iso file you just downloaded. Then, select an amount of memory and storage you want to allocate to the virtual machine. I have 8GB memory andd 32GiB storage. Then, click continue until you arrive at the summary section, where you can name your VM.
+In the boot iso image section, search and insert the .iso file you just downloaded. Then, select an amount of memory and storage you want to allocate to the virtual machine. I have 8GB memory andd 64GiB storage. Then, click continue until you arrive at the summary section, where you can name your VM.
 
 Once that is done, click save. The virtual machine should appear on your left. click on the start button, and wait. You will see what is called the GRUB boot menu. Select the "Try or install Ubuntu".
 
