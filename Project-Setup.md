@@ -7,7 +7,7 @@ Ubuntu is a Linux distribution, a ready-to-use operating system that is built on
 2. Ubuntu is the most common choice when it comes to messing around with the flight stack.
 3. Linux distros (distributions) are open source, meaning they can be used by anyone and are open to modifications, with excellent support.
 
-## How to set it up
+## How to set it up (VM: archived)
 ### Mac
 For Macs, we will be using a virtual machine. A virtual machine takes storage on the disk and dedicates it to installing Ubuntu. The emulator we will be using is called UTM, which can be downloaded from [this link](https://mac.getutm.app/).
 
