@@ -1,0 +1,15 @@
+### State Diagrams ###
+Considering AEAC 2026 rules, the following state diagrams represent the two tasks that will be accomplished by the drone.
+
+![DroneUMLStateMachine (2)](https://github.com/user-attachments/assets/c530475d-6401-4c67-923d-04682878864f)
+
+Notes:
+- Object detection and reconfiguring pathfinding/geofencing should happen concurrently with the flight window.
+- Looping happens before any object detection happens, so we must go to the site after looping only.
+- 
+
+
+![Mission 2 State Diagram (1)](https://github.com/user-attachments/assets/23f2e14d-50df-4acb-adcc-b6383b484b9f)
+
+
+
