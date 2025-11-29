@@ -11,5 +11,6 @@ Notes:
 
 ![Mission 2 State Diagram (1)](https://github.com/user-attachments/assets/23f2e14d-50df-4acb-adcc-b6383b484b9f)
 
+This is the class diagram (tentative):
 
-
+<img width="684" height="385" alt="Screenshot 2025-11-29 at 12 49 54 PM" src="https://github.com/user-attachments/assets/103ce08c-fa8c-46fe-8fc7-3d35dd585c95" />
