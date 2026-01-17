@@ -1,13 +1,21 @@
-**STILL UNDER CONSTRUCTION (if any issues persist, edit the issue + fix under troubleshooting**
+**STILL UNDER CONSTRUCTION (if any issues persist, edit the issue + fix under troubleshooting)**
 
 ## Ubuntu Setup:
 ### What is Ubuntu and why do we use it?
 Ubuntu is a Linux distribution, a ready-to-use operating system that is built on top of the Linux kernel. For the project, we will be using Ubuntu 22.04.3 (Codenamed Jammy Jellyfish) as our main OS, for many reasons:
 1. ROS2 is a library practically built to be compatible with Ubuntu.
 2. Ubuntu is the most common choice when it comes to messing around with the flight stack.
-3. Linux distros (distributions) are open source, meaning they can be used by anyone and are open to modifications, with excellent support.
+3. Linux distros (distributions) are open source, meaning they can be used by anyone and are open to modifications, with excellent support.<br>
 
-## How to set it up (VM: archived)
+Most packages and applications we will be using for drones (such as ROS2) do not support macOS or Windows OS. Its compatibility matches with a Linux OS, which is why we decided on using Ubuntu (a specific version of Linux) as a workspace. Beforehand, an Ubuntu image was used for a virtual machine setup on each computer, but it was agreed that this is not optimal, as VMs would dedicate a specific space on a computer to run, and no one knows how much space they actually need, which requires nonstop configuration. We will be using a Docker image instead, which is much better due to it taking up space dedicated to your host operating system. This means it does not need partition reconfiguration, and everyone will share the same setups. The section below will explain how Docker works, and how prepare your own environment.
+
+## Docker
+Docker is a platform that uses OS-level virtualization to deliver software in packages called containers. A container is a standard unit of software that bundles up code and all its dependencies (libraries, configuration files, specific versions of programming languages). Unlike a Virtual Machine (VM), which includes another operating system (Linux in our case), a Docker container shares the host's operating system kernel. Think of an Image as a read-only template or a "blueprint." It contains the instructions for creating a Docker container. If you want to run a web server, you download a "Web Server Image", which in our case would be an Ubuntu image. When you "run" that image, it becomes a Container (the active, running process). This makes containers much smaller, faster to start, and less "heavy" on your computer's memory. Everyone will have the same workspace installed on their laptop, which provides flexibility. Note: on the rare occasion a member uses Linux as their main OS already, this step is not needed.
+
+### Docker installation
+Start by installing Docker on your computer with [this link](https://www.docker.com/get-started/). It doesn't matter which OS you are running.
+The process then differs from
+## How to set up a Virtual Machine(archived for future if needed)
 ### Mac
 For Macs, we will be using a virtual machine. A virtual machine takes storage on the disk and dedicates it to installing Ubuntu. The emulator we will be using is called UTM, which can be downloaded from [this link](https://mac.getutm.app/).
 
