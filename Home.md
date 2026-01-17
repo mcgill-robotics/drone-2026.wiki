@@ -1,6 +1,6 @@
 Welcome to the drone-2026 wiki!
 
-### Directory structure
+# Directory structure
 The directory structure in this wiki goes as follows: <br>
 
 |<br>
