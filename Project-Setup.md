@@ -7,17 +7,30 @@ Ubuntu is a Linux distribution, a ready-to-use operating system that is built on
 2. Ubuntu is the most common choice when it comes to messing around with the flight stack.
 3. Linux distros (distributions) are open source, meaning they can be used by anyone and are open to modifications, with excellent support.<br>
 
-Most packages and applications we will be using for drones (such as ROS2) do not support macOS or Windows OS. Its compatibility matches with a Linux OS, which is why we decided on using Ubuntu (a specific version of Linux) as a workspace. Beforehand, an Ubuntu image was used for a virtual machine setup on each computer, but it was agreed that this is not optimal, as VMs would dedicate a specific space on a computer to run, and no one knows how much space they actually need, which requires nonstop configuration. We will be using a Docker image instead, which is much better due to it taking up space dedicated to your host operating system. This means it does not need partition reconfiguration, and everyone will share the same setups. The section below will explain how Docker works, and how prepare your own environment.
+Most packages and applications we will be using for drones (such as ROS2) do not support macOS or Windows OS. Its compatibility matches with a Linux OS, which is why we decided on using Ubuntu (a specific version of Linux) as a workspace. Beforehand, an Ubuntu image was used for a virtual machine setup on each computer, but it was agreed that this is not optimal, as VMs would dedicate a specific space on a computer to run, and no one knows how much space they actually need, which requires nonstop configuration. We will be using a Docker image instead, which is much better due to it taking up space dedicated to your host operating system. This means it does not need partition reconfiguration, and everyone will share the same setups. The section below will explain how Docker works, and how prepare your own environment. Windows users will go for the ever so reliable WSL2.
 
-## Docker
+## Docker (FOR MAC)
 Docker is a platform that uses OS-level virtualization to deliver software in packages called containers. A container is a standard unit of software that bundles up code and all its dependencies (libraries, configuration files, specific versions of programming languages). Unlike a Virtual Machine (VM), which includes another operating system (Linux in our case), a Docker container shares the host's operating system kernel. Think of an Image as a read-only template or a "blueprint." It contains the instructions for creating a Docker container. If you want to run a web server, you download a "Web Server Image", which in our case would be an Ubuntu image. When you "run" that image, it becomes a Container (the active, running process). This makes containers much smaller, faster to start, and less "heavy" on your computer's memory. Everyone will have the same workspace installed on their laptop, which provides flexibility. Note: on the rare occasion a member uses Linux as their main OS already, this step is not needed.
 
 ### Docker installation
-Start by installing Docker on your computer with [this link](https://www.docker.com/get-started/). It doesn't matter which OS you are running.
-The process then differs from
-## How to set up a Virtual Machine(archived for future if needed)
-### Mac
-For Macs, we will be using a virtual machine. A virtual machine takes storage on the disk and dedicates it to installing Ubuntu. The emulator we will be using is called UTM, which can be downloaded from [this link](https://mac.getutm.app/).
+Start by installing Docker on your computer with [this link](https://www.docker.com/get-started/). It doesn't matter which OS you are running. Then, download [The docker file](https://drive.google.com/drive/folders/1EQ8nA4uetPNe0dPFiyfp237TbA_TUQLr?dmr=1&ec=wgc-drive-hero-goto) from the drive. This file acts as a blueprint for the virtual environment. I suggest creating a folder somewhere (Desktop, Documents, doesn't matter too much), and dropping the DockerFile in there. Next, open VScode, and navigate to that file (using cd <filenames> and ls <directory contents> if needed). <br>
+<img width="1114" height="530" alt="Screenshot 2026-01-21 at 7 43 43 PM" src="https://github.com/user-attachments/assets/83b01c04-b39d-49c5-a4f3-a8147d6504e4" /><br>
+````
+docker build -t <name of image> .
+````
+Run the following line in your terminal. You HAVE to be in the directory with the Dockerfile to do this. After that, you are pretty much set. When building the image, docker will keep the blueprints, and you can literally run the container from any directory. This means you can go into your desktop folder for example and run the container. The name of the image, ie the tag, doesn't matter: it's just a label you give to your image. Once the container is built, you won't have to touch the dockerfile unless we want to add functionality to our environment (maybe gazebo). For now, in any directory, you can write this command: <br>
+````
+docker run -it --rm \             
+  --name my_gazebo_container \
+  -v "$(pwd):/app" \
+  ros2_gazebo_image
+````
+Remember that the main point of us doing this is to use ROS2 libraries. Once you run the container, you should see something like 
+`root@1234:/app #`. You are now in your container, by typing ros2 in the command line, yo should see this:
+<img width="762" height="477" alt="Screenshot 2026-01-21 at 7 51 51 PM" src="https://github.com/user-attachments/assets/a35c3adb-c603-47a5-b229-1e1238847d93" />
+
+
+### WSL2 (FOR WINDOWS)
 
 Once downloaded, we want to ideally virtualize the OS (virtualize because we will use the same architecture image), so download the live server ubuntu jammy arm64 [here](https://cdimage.ubuntu.com/releases/jammy/release/).
 
