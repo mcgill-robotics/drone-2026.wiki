@@ -23,7 +23,7 @@ Run the following line in your terminal. You HAVE to be in the directory with th
 docker run -it --rm \             
   --name my_gazebo_container \
   -v "$(pwd):/app" \
-  ros2_gazebo_image
+  <name of image>
 ````
 Remember that the main point of us doing this is to use ROS2 libraries. Once you run the container, you should see something like 
 `root@1234:/app #`. You are now in your container, by typing ros2 in the command line, yo should see this:
