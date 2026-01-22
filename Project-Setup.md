@@ -20,10 +20,7 @@ docker build -t <name of image> .
 ````
 Run the following line in your terminal. You HAVE to be in the directory with the Dockerfile to do this. After that, you are pretty much set. When building the image, docker will keep the blueprints, and you can literally run the container from any directory. This means you can go into your desktop folder for example and run the container. The name of the image, ie the tag, doesn't matter: it's just a label you give to your image. Once the container is built, you won't have to touch the dockerfile unless we want to add functionality to our environment (maybe gazebo). For now, in any directory, you can write this command: <br>
 ````
-docker run -it --rm \             
-  --name my_gazebo_container \
-  -v "$(pwd):/app" \
-  <name of image>
+docker run -it --rm --name my_gazebo_container -v "$(pwd):/app" <name of image>
 ````
 Remember that the main point of us doing this is to use ROS2 libraries. Once you run the container, you should see something like 
 `root@1234:/app #`. You are now in your container, by typing ros2 in the command line, yo should see this:
