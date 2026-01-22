@@ -31,7 +31,12 @@ Remember that the main point of us doing this is to use ROS2 libraries. Once you
 
 
 ### WSL2 (FOR WINDOWS)
+In Windows, we need to install Ubuntu 22.04 (Jammy) under WSL 2. This is only possible on Windows 10 version 2004 and higher or Windows 11. To do so, open the Windows command prompt as administrator and run wsl --install. Once that's done, restart your computer and open the Terminal application (Use the search bar if you need to, I also recommend pinning it to your taskbar once it's open). Click on the "v" next to the "+" in the top bar, go to settings, and change "Default profile" to "Ubuntu" (If Ubuntu doesn't appear as a possible choice, it was not installed properly, try wsl --install again). Then, under the "Profiles" section, find your Ubuntu profile, and enable "Run this profile as Administrator". Finally, press the "+" to open your Ubuntu terminal. Run cd && git clone https://github.com/mcgill-robotics/drone to be on the same page as Mac users.
 
+
+
+
+# VM section (not important)
 Once downloaded, we want to ideally virtualize the OS (virtualize because we will use the same architecture image), so download the live server ubuntu jammy arm64 [here](https://cdimage.ubuntu.com/releases/jammy/release/).
 
 once the .iso file is downloaded, open UTM, and click on "Add virtual machine" -> "virtualization" -> "Linux".
