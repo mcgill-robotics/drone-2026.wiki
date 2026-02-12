@@ -26,6 +26,10 @@ Remember that the main point of us doing this is to use ROS2 libraries. Once you
 `root@1234:/app #`. You are now in your container, by typing ros2 in the command line, yo should see this:
 <img width="762" height="477" alt="Screenshot 2026-01-21 at 7 51 51 PM" src="https://github.com/user-attachments/assets/a35c3adb-c603-47a5-b229-1e1238847d93" />
 
+if you want to run another terminal of the container, use this command:
+````
+docker exec -it <container_name_or_id> bash
+````
 
 ### WSL2 (FOR WINDOWS)
 In Windows, we need to install Ubuntu 22.04 (Jammy) under WSL 2. This is only possible on Windows 10 version 2004 and higher or Windows 11. To do so, open the Windows command prompt as administrator and run wsl --install. Once that's done, restart your computer and open the Terminal application (Use the search bar if you need to, I also recommend pinning it to your taskbar once it's open). Click on the "v" next to the "+" in the top bar, go to settings, and change "Default profile" to "Ubuntu" (If Ubuntu doesn't appear as a possible choice, it was not installed properly, try wsl --install again). Then, under the "Profiles" section, find your Ubuntu profile, and enable "Run this profile as Administrator". Finally, press the "+" to open your Ubuntu terminal.
