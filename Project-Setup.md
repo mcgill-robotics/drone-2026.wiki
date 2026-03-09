@@ -31,6 +31,20 @@ if you want to run another terminal of the container, use this command:
 docker exec -it <container_name_or_id> bash
 ````
 
+As of now, for sims, using multiple applications such as gazebo or rviz2 can prove to be annoying. This is because they require direct access to your Mac's physical graphics hardware to render 3D windows, but the container is an isolated environment that lacks a built-in "bridge" to your display and GPU. so in the meantime we can work with an open source image provided by OSRF. Before, go to you docker desktop settings, and switch VirtioFS to gRPC FUSE in file sharing implementation. This prevents resource deadlocks, as VirtioFS gets confused when large files are shared. After that is set, run this command:
+````
+docker run -it --rm \
+  -p 8080:80 \
+  --shm-size=512m \-e LIBGL_ALWAYS_SOFTWARE=1 \
+-e GALLIUM_DRIVER=llvmpipe \
+  -v "$(pwd):/home/ubuntu/ros2_ws/src/my_project" \
+  tiryoh/ros2-desktop-vnc:humble
+````
+The -v line is especially important, as it serves as the "bridge" between the image and your code. with this, you can access the session by typing *localhost:8080* in any web browser. 
+
+<img width="1857" height="876" alt="Screenshot 2026-03-08 at 11 04 06 PM" src="https://github.com/user-attachments/assets/ad6423f3-dc6b-45af-99cb-8d9a15b3ea8a" />
+
+
 ### WSL2 (FOR WINDOWS)
 In Windows, we need to install Ubuntu 22.04 (Jammy) under WSL 2. This is only possible on Windows 10 version 2004 and higher or Windows 11. To do so, open the Windows command prompt as administrator and run wsl --install. Once that's done, restart your computer and open the Terminal application (Use the search bar if you need to, I also recommend pinning it to your taskbar once it's open). Click on the "v" next to the "+" in the top bar, go to settings, and change "Default profile" to "Ubuntu" (If Ubuntu doesn't appear as a possible choice, it was not installed properly, try wsl --install again). Then, under the "Profiles" section, find your Ubuntu profile, and enable "Run this profile as Administrator". Finally, press the "+" to open your Ubuntu terminal.
 
