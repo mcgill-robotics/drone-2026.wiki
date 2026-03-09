@@ -30,7 +30,7 @@ if you want to run another terminal of the container, use this command:
 ````
 docker exec -it <container_name_or_id> bash
 ````
-
+### For sims
 As of now, for sims, using multiple applications such as gazebo or rviz2 can prove to be annoying. This is because they require direct access to your Mac's physical graphics hardware to render 3D windows, but the container is an isolated environment that lacks a built-in "bridge" to your display and GPU. so in the meantime we can work with an open source image provided by OSRF. Before, go to you docker desktop settings, and switch VirtioFS to gRPC FUSE in file sharing implementation. This prevents resource deadlocks, as VirtioFS gets confused when large files are shared. After that is set, run this command:
 ````
 docker run -it --rm \
