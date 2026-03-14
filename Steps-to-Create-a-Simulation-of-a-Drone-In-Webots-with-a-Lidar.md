@@ -193,4 +193,4 @@ int main(int argc, char **argv) {
 It will create a CSV file and it will create a point in each 20 sec (it can be adapted).
 Save it, click the setting button and reload the world.
 Open an existing file in the small tool bar (right top).
-You will find a file "pointcloud.csv".
+You will find a file "pointcloud.csv". Comments with S.S. just mean that we added this code afterwards. 
