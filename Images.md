@@ -15,3 +15,16 @@
 
 ## velocity local
 <img width="367" height="472" alt="image" src="https://github.com/user-attachments/assets/14e05dfd-213d-4656-a0bb-342cd82f6a6a" />
+
+## acceleration
+<img width="367" height="472" alt="image" src="https://github.com/user-attachments/assets/df5110bf-5522-4878-968b-b13ba0b4833b" />
+
+## Altitude
+<img width="364" height="142" alt="image" src="https://github.com/user-attachments/assets/fb9202a4-df08-4159-97f4-5d11704292d6" />
+
+## GPS raw
+<img width="364" height="363" alt="image" src="https://github.com/user-attachments/assets/a159c53d-fbf2-460c-8f7a-408f358216dd" />
+
+### GPS topics
+<img width="613" height="91" alt="image" src="https://github.com/user-attachments/assets/4506f6d7-b05f-439b-b98a-20f277e2c10b" />
+
