@@ -1,3 +1,12 @@
+## Debug
+- Make sure telem port is correct/has mavros. you can set telem on QGroundControl
+- Run ```screen /dev/ttyTHS1 921600``` to check dev port for activity, then run ```sudo lsof /dev/ttyTHS1```, then kill (kill PID) screen process. This is to prevent the screening from taking ressources.
+
+## Run
+- ```ros2 launch mavros px4.launch fcu_url:=serial:///dev/ttyTHS1:921600```
+- ```on a separate terminal, you can run other processes ```
+
+
 <img width="669" height="420" alt="image" src="https://github.com/user-attachments/assets/c3fc05e0-8c3e-41cb-9518-e11b85663106" />
 
 
