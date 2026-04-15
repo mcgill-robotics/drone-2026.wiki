@@ -39,3 +39,7 @@
 
 ## RTK
 <img width="356" height="473" alt="image" src="https://github.com/user-attachments/assets/407450ec-dabe-43b3-b93d-75d1d2254343" />
+
+## Isaac ROS Documentation
+Backported new nvblox to Isaac ROS 3.2 ABI
+- Conceptually, we spin up isaac_ros in a docker container, inside which nvblox runs
