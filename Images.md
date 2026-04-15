@@ -3,7 +3,8 @@
 - Run ```screen /dev/ttyTHS1 921600``` to check dev port for activity, then run ```sudo lsof /dev/ttyTHS1```, then kill (kill PID) screen process. This is to prevent the screening from taking ressources.
 
 ## Run
-- ```ros2 launch mavros px4.launch fcu_url:=serial:///dev/ttyTHS1:921600```
+- `ros2 launch mavros px4.launch fcu_url:=serial:///dev/ttyTHS1:921600`
+- `ros2 run plotjuggler plotjuggler`
 - ```on a separate terminal, you can run other processes ```
 
 
@@ -43,3 +44,12 @@
 ## Isaac ROS Documentation
 Backported new nvblox to Isaac ROS 3.2 ABI
 - Conceptually, we spin up isaac_ros in a docker container, inside which nvblox runs
+
+## Message types
+<img width="976" height="1091" alt="Screenshot from 2026-04-15 19-13-44" src="https://github.com/user-attachments/assets/312e349e-5bdf-40cb-af36-3e8e2c32410b" />
+<img width="976" height="1091" alt="Screenshot from 2026-04-15 19-13-50" src="https://github.com/user-attachments/assets/b8d16c59-3ac5-4662-bebd-ac0818285561" />
+<img width="976" height="1091" alt="Screenshot from 2026-04-15 19-14-14" src="https://github.com/user-attachments/assets/469b8b39-ebe3-48bc-9ad8-0329a4b1db9f" />
+<img width="976" height="1091" alt="Screenshot from 2026-04-15 19-14-25" src="https://github.com/user-attachments/assets/e655d9a4-affd-4c71-b049-70aa4ecd4585" />
+<img width="976" height="1091" alt="Screenshot from 2026-04-15 19-14-33" src="https://github.com/user-attachments/assets/028ea50d-73e4-44e7-b1d9-8d8dc85e093f" />
+<img width="976" height="1091" alt="Screenshot from 2026-04-15 19-14-36" src="https://github.com/user-attachments/assets/db33984d-6730-4d0c-8011-a3128a245d13" />
+
