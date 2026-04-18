@@ -14,3 +14,6 @@ Notes:
 This is the class diagram (tentative):
 
 <img width="684" height="385" alt="Screenshot 2025-11-29 at 12 49 54 PM" src="https://github.com/user-attachments/assets/103ce08c-fa8c-46fe-8fc7-3d35dd585c95" />
+
+### mission controller list of functions ###
+Due to the size of the controller functionality code, below is the list of functions present for use, as well as a small description of each function.
