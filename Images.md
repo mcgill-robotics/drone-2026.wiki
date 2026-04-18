@@ -45,7 +45,7 @@
 Backported new nvblox to Isaac ROS 3.2 ABI
 - Conceptually, we spin up isaac_ros in a docker container, inside which nvblox runs
 
-## Message types
+## Topic Message Types
 <img width="976" height="1091" alt="Screenshot from 2026-04-15 19-13-44" src="https://github.com/user-attachments/assets/312e349e-5bdf-40cb-af36-3e8e2c32410b" />
 <img width="976" height="1091" alt="Screenshot from 2026-04-15 19-13-50" src="https://github.com/user-attachments/assets/b8d16c59-3ac5-4662-bebd-ac0818285561" />
 <img width="976" height="1091" alt="Screenshot from 2026-04-15 19-14-14" src="https://github.com/user-attachments/assets/469b8b39-ebe3-48bc-9ad8-0329a4b1db9f" />
