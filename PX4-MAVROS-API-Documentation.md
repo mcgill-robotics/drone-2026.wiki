@@ -1,5 +1,3 @@
-# PX4 MAVROS API Documentation
-
 ## Overview
 
 This documentation covers the unified PX4 interface for the drone-2026 project, which combines three core modules:
