@@ -2,6 +2,8 @@
 - Make sure telem port is correct/has mavros. you can set telem on QGroundControl
 - Run ```screen /dev/ttyTHS1 921600``` to check dev port for activity, then run ```sudo lsof /dev/ttyTHS1```, then kill (kill PID) screen process. This is to prevent the screening from taking ressources.
 
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGvl3QOcb6iepy8lpqUZbSNwZwT95cSciWnVu5AfJO0s tvuong11@mimi.cs.mcgill.ca
+
 ## Run
 - `ros2 launch mavros px4.launch fcu_url:=serial:///dev/ttyTHS1:921600`
 - `ros2 run plotjuggler plotjuggler`
