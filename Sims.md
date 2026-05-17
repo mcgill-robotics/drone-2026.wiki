@@ -7,7 +7,7 @@ cd PX4-Autopilot
 ````
 Within this directory, we will run a make of a specific drone model, in a specific premade gazebo world.
 ````
-PX4_GZ_WORLD=lawn PX4_GZ_MODEL=gz_x500 make px4_sitl gz_x500
+PX4_GZ_WORLD=lawn PX4_HOME_LAT=45.5065396 PX4_HOME_LON=-73.5802817 PX4_HOME_ALT=15 PX4_GZ_MODEL=gz_x500 make px4_sitl gz_x500
 ````
 The PX4_GZ_WORLD environment variable can be changed to another premade gazebo world. You can choose which world to load the drone in from `/usr/share/gz/gz-sim*/worlds` or `~/PX4-Autopilot/Tools/simulation/gz/worlds/` (within these directories). just write the name of the world without the .sdf extension. PX4_GZ_MODEL indicates the type of drone we want to load in the environment. The simple quadrotor is labelled gz_x500, so generally this does not need to be modified. 
 
