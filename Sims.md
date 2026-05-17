@@ -1,3 +1,28 @@
+# Gazebo
+Gazebo is the simulation environment we use to test the drone's behavior in real time. Due to the difficulty in portability, as of now we can only run gazebo on the jetson itself (or on a Linux computer). The jetson also has QgroundControl installed. To run tests on the sim, the following setup workflow is required (needs 2 terminals):
+### 1
+go into the PX4 autopilot directory. The binaries to run a drone in an environment are located here.
+````
+cd PX4-Autopilot
+````
+Within this directory, we will run a make of a specific drone model, in a specific premade gazebo world.
+````
+PX4_GZ_WORLD=lawn PX4_GZ_MODEL=gz_x500 make px4_sitl gz_x500
+````
+The PX4_GZ_WORLD environment variable can be changed to another premade gazebo world. You can choose which world to load the drone in from `/usr/share/gz/gz-sim*/worlds` or `~/PX4-Autopilot/Tools/simulation/gz/worlds/` (within these directories). just write the name of the world without the .sdf extension. PX4_GZ_MODEL indicates the type of drone we want to load in the environment. The simple quadrotor is labelled gz_x500, so generally this does not need to be modified. 
+
+Once this is done, the next step would be to execute QGroundControl (no particular order, you can start QGC first or PX4 gazebo first). In *another terminal*, you can run:
+````
+flatpak run org.mavlink.qgroundcontrol
+````
+This will launch QGroundControl. it should automatically connect to the drone in the sim. if the top left shows NOT READY and is red, then it means the px4 instance lsot connection with QGC. rerun the PX4 line and it should turn green.Now all that is left is to run the script in sitl mode.
+
+The test files in the repo all should have a "--sitl" argument. This allows the tests to be run within a gazebo environment, all while keeping the integrity of the hardware tests. For example:
+````
+python3 test_hover.py --sitl
+````
+## Editing Steps to Create a Simulation of a Drone In Webots with a Lidar
+
 1. Open a sample world with (robots->dji->mavic->mavic_2_pro.wbt)
 2. Implement the front camera with : Overlays (top bar) -> MAVIC 2 PRO OVERLAYS -> CAMERA DEVICE -> SHOW
 3. In the tree, MAVIC2PRO "MAVIC 2 PRO" - "Go in bodySlot" - Right click for add new - search for Lidar and add it
